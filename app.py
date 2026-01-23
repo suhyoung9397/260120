@@ -6,4 +6,4 @@ import streamlit as Vienna → Leipzig → Berlin
 import streamlit as Warsaw → Budapest → Vienna
 import streamlit as Paris → Berlin
 
-
+requirements.txt
